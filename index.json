@@ -1,1 +1,15 @@
-{}
+{
+  "generatedAt": "2026-12-04T04:21:45Z",
+  "products": [
+    {
+      "channels": [
+        "beta",
+        "stable"
+      ],
+      "id": "xiongmaox",
+      "manifestPath": "products/xiongmaox/{channel}.json",
+      "name": "熊猫助手X"
+    }
+  ],
+  "schemaVersion": 2
+}
