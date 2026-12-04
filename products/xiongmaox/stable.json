@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "productId": "xiongmaox",
+  "channel": "stable",
+  "revision": 18,
+  "generatedAt": "2026-11-17T16:09:21Z",
+  "enabled": true,
+  "latestVersion": "1.5.3",
+  "build": 1,
+  "minimumVersion": "",
+  "blockedVersions": [],
+  "allowDowngrade": false,
+  "force": false,
+  "forceAfter": "",
+  "rolloutPercent": 100,
+  "rolloutSalt": "1.5.3",
+  "recheckIntervalMinutes": 240,
+  "publishedAt": "2026-11-17T13:40:45Z",
+  "title": "修复抖音点赞，优化平台接口",
+  "notes": "1. 修复dy点赞 等问题 如果点赞有问题请更新\n2. 优化平台接口",
+  "releasePageUrl": "https://github.com/lindaehuhq/xiongmaox-releases/releases/tag/v1.5.3",
+  "assets": {
+    "windows-amd64": {
+      "fileName": "xiongmaox-1.5.3-windows-amd64.exe",
+      "size": 7948321,
+      "sha256": "04c51e8a93245140b26365ecefc4cd42844b716f614a1dd6772b2919468b505c",
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/lindaehuhq/xiongmaox-releases/releases/download/v1.5.3/xiongmaox-1.5.3-windows-amd64.exe",
+        "https://ghfast.top/https://github.com/lindaehuhq/xiongmaox-releases/releases/download/v1.5.3/xiongmaox-1.5.3-windows-amd64.exe",
+        "https://ghproxy.net/https://github.com/lindaehuhq/xiongmaox-releases/releases/download/v1.5.3/xiongmaox-1.5.3-windows-amd64.exe",
+        "https://github.com/lindaehuhq/xiongmaox-releases/releases/download/v1.5.3/xiongmaox-1.5.3-windows-amd64.exe"
+      ]
+    }
+  },
+  "announcement": {
+    "enabled": false,
+    "id": "",
+    "message": "",
+    "startsAt": "",
+    "endsAt": ""
+  }
+}
